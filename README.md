@@ -9,7 +9,6 @@
 Aplicación full-stack que permite al dueño de un vehículo registrar todos los gastos asociados al auto y obtener indicadores clave para la toma de decisiones financieras.
 
 ## Grupo 117 - Integrantes:
-Anahi Betancort - anahi.betancort@gmail.com
 Camila Rissi - rissicamila07@gmail.com
 Gabriela Machin - gabrielamachin@gmail.com
 
@@ -27,8 +26,8 @@ Gabriela Machin - gabrielamachin@gmail.com
 
 ## Entrega del proyecto
 
-- [Video de presentación](URL_DEL_VIDEO)
-- [Informe PDF](URL_DEL_INFORME_PDF)
+- [Video de presentación](https://drive.google.com/drive/folders/1XQ3ZxvHMG_wHpi5yUWZbVjK2E_OKpvSC?usp=sharing)
+- [Informe PDF](Trabajo%20Final%20-%20Grupo%20117%20-%20Camila%20Rissi%20y%20Gabriela%20Machin.pdf)
 
 ---
 
